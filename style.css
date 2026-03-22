@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+   background-color: orange;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.login_box{
+    background-color: rgba(255, 255, 255, 0.714);
+    width: 30%;
+    height: 60%;
+    backdrop-filter: blur(20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Username{
+ width: 60%;
+ height: 10%;
+}
+#password{
+ width: 60%;
+ height: 10%;
+}
+#login_btn{
+ width: 40%;
+ height: 10%;
+}
